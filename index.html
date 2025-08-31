@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASCII Flow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div id="fluid-container"></div>
+  <audio id="audio-player" style="display: none;"></audio>
+
+  <div id="control-panel">
+    <div class="knob-section">
+      <div class="knob-container">
+        <div class="knob" id="knob-speed">
+          <div class="indicator"></div>
+        </div>
+        <label for="knob-speed">SPEED</label>
+      </div>
+      <div class="knob-container">
+        <div class="knob" id="knob-complexity">
+          <div class="indicator"></div>
+        </div>
+        <label for="knob-complexity">COMPLEXITY</label>
+      </div>
+      <div class="knob-container">
+        <div class="knob" id="knob-density">
+          <div class="indicator"></div>
+        </div>
+        <label for="knob-density">DENSITY</label>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="preset-section">
+      <button class="preset-button" id="preset-calm">CALM</button>
+      <button class="preset-button" id="preset-noise">NOISE</button>
+      <button class="preset-button" id="preset-wave">WAVE</button>
+      <button class="preset-button" id="preset-glitch">GLITCH</button>
+      <button class="preset-button" id="preset-spectrum">SPECTRUM</button>
+    </div>
+    <div class="divider"></div>
+    <div class="audio-section">
+        <div id="audio-playback-controls" class="hidden">
+            <div id="time-display">0:00 / 0:00</div>
+            <input type="range" id="seek-bar" value="0" step="0.1">
+        </div>
+        <input type="file" id="audio-file-input" accept="audio/*" style="display: none;">
+        <label for="audio-file-input" class="audio-button">LOAD</label>
+        <button class="audio-button" id="play-pause-button">PLAY</button>
+    </div>
+  </div>
+
+  <script type="module" src="index.tsx"></script>
+</body>
+</html>
