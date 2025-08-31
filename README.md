@@ -11,6 +11,9 @@ ASCII Flow is a real-time ASCII art visualizer using `Perlin noise` that generat
 <img width="800" height="475" alt="GHBanner" src="./image.png" />
 </div>
 
+## 🌐 Live Demo
+**[Try ASCII Flow Online](https://initt.github.io/ascii-flow/)**
+
 
 ## About Sample Audio
 `example/yume.mp3` contains an audio file distributed by "Amacha Music Studio" as free BGM material.
